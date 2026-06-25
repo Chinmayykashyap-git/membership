@@ -1,0 +1,59 @@
+body{
+font-family:Arial,sans-serif;
+}
+
+.hero{
+background:linear-gradient(rgba(0,60,120,.8),rgba(0,60,120,.8)),
+url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200");
+background-size:cover;
+background-position:center;
+color:white;
+padding:120px 20px;
+}
+
+.hero h1{
+font-size:56px;
+font-weight:700;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+font-size:20px;
+margin-bottom:25px;
+}
+
+.btn-ieee{
+background:#0066b3;
+color:white;
+border:none;
+padding:12px 28px;
+}
+
+.btn-ieee:hover{
+background:#004e89;
+color:white;
+}
+
+.benefit-card{
+padding:25px;
+height:100%;
+border:none;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.benefit-card:hover{
+transform:translateY(-5px);
+}
+
+.qr{
+max-width:250px;
+}
+
+footer{
+background:#003c78;
+color:white;
+padding:20px;
+margin-top:40px;
+}
